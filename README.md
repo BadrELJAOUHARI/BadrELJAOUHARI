@@ -31,31 +31,48 @@ I'm particularly interested in applying statistical learning, NLP and AI to poli
 
 ### 03 / featured projects
 
-#### [UN Voting Explorer v2.0](https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2)
+<table>
+  <tr>
+    <td width="39%" align="center" valign="middle">
+      <a href="https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2"><img src="./assets/un-voting-pixel.gif" alt="Animated pixel-art geopolitical data terminal with a globe, heatmap and voting trend" width="100%" /></a>
+      <sub>01 / geopolitical analytics</sub>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2">UN Voting Explorer v2.0</a></strong>
+      <p>Explore UN General Assembly voting behaviour from 1946 to 2026: <strong>954,189 observations, 5,729 voting records and 202 historical country codes</strong>.</p>
+      <p>Interactive alignment maps, historical shifts, clustering, voting networks, sensitivity analysis, issue classification and a small-corpus RAG prototype.</p>
+      <sub><code>Python</code> <code>FastAPI</code> <code>Streamlit</code> <code>Docker</code> <code>scikit-learn</code> <code>NetworkX</code> <code>pytest</code></sub>
+      <p><a href="https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2">Explore project ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/BadrELJAOUHARI/orbit-observatory/tree/main/orbit-observatory"><img src="./assets/orbit-pixel.gif" alt="Animated pixel-art orbital scene with moving planets and a timeline" width="100%" /></a>
+      <sub>02 / computational politics</sub>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/BadrELJAOUHARI/orbit-observatory/tree/main/orbit-observatory">ORBIT | Strategic Narrative Observatory</a></strong>
+      <p>A 3D research prototype for exploring diplomatic positions on international conflicts. Curated evidence on Ukrainian sovereignty, interactive timelines and original-source dossiers.</p>
+      <p><em>Experimental prototype; corpus expansion and validated NLP measurement are ongoing.</em></p>
+      <sub><code>Python</code> <code>JavaScript</code> <code>Three.js</code> <code>Text annotation</code></sub>
+      <p><a href="https://github.com/BadrELJAOUHARI/orbit-observatory/tree/main/orbit-observatory">Explore project ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/BadrELJAOUHARI/GlmmTMB-mice"><img src="./assets/imputation-pixel.gif" alt="Animated pixel-art missing-data matrix with cells filling in and a simulation trace" width="100%" /></a>
+      <sub>03 / statistical methodology</sub>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/BadrELJAOUHARI/GlmmTMB-mice">Multilevel imputation with glmmTMB + mice</a></strong>
+      <p>A custom R imputation function and simulation study comparing multilevel multiple imputation approaches across different missing-data settings, including performance and runtime comparisons.</p>
+      <sub><code>R</code> <code>mice</code> <code>glmmTMB</code> <code>Monte Carlo</code></sub>
+      <p><a href="https://github.com/BadrELJAOUHARI/GlmmTMB-mice">Explore project ↗</a></p>
+    </td>
+  </tr>
+</table>
 
-An interactive research application for exploring UN General Assembly voting behaviour from 1946 to 2026. Built on a reproducibly prepared official UN dataset of **954,189 country-vote observations, 5,729 voting records and 202 historical country codes**.
-
-- Bilateral and multi-country voting comparisons, historical alignment shifts, interactive maps and similarity rankings.
-- Hierarchical clustering, voting networks, overlap diagnostics and sensitivity analysis.
-- Transparent rule-based issue classification and a documentary search assistant using keyword retrieval and TF-IDF/latent semantic indexing, with optional citation-based LLM generation over a small resolution corpus.
-
-**Stack:** Python, pandas, NumPy, SciPy, scikit-learn, NetworkX, FastAPI, Streamlit, Plotly, Docker Compose, pytest, GitHub Actions.
-
-[Explore the v2.0 source and documentation](https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2) · [Data and methodology](https://github.com/BadrELJAOUHARI/un-voting/blob/un-voting-explorer-v2/README.md)
-
-#### [ORBIT | Strategic Narrative Observatory](https://github.com/BadrELJAOUHARI/orbit-observatory/tree/main/orbit-observatory)
-
-An experimental 3D research interface for exploring diplomatic narratives and positions on international conflicts. The current prototype visualizes a small curated corpus of statements concerning Ukrainian sovereignty and territorial integrity, with a timeline, evidence dossiers and links to original sources.
-
-**Stack:** Python, JavaScript, Three.js, text annotation and interactive visualization.
-
-*Research prototype; corpus expansion and validated NLP-based measurement remain ongoing work.*
-
-#### [Multilevel imputation with glmmTMB + mice](https://github.com/BadrELJAOUHARI/GlmmTMB-mice)
-
-A custom R imputation function and simulation study comparing multilevel multiple imputation approaches under different missing-data settings. Includes model-performance and runtime comparisons.
-
-**Stack:** R, mice, glmmTMB, multilevel modelling, Monte Carlo simulation.
+<sub>Pixel-art illustrations of each project's concept, not screenshots or empirical results.</sub>
 
 #### More research and experiments
 
