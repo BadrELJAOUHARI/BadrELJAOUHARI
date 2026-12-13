@@ -1,6 +1,6 @@
 <!-- GitHub profile README for BadrELJAOUHARI/BadrELJAOUHARI -->
 <div align="center">
-  <img src="./assets/night-window.gif" alt="Lo-fi pixel art. A late-night desk, a glowing city window and the name Badr El Jaouhari." width="100%" />
+  <img src="./assets/amsterdam-workspace-banner.png" alt="Lo-fi pixel art of Badr working at a desk overlooking Amsterdam canals at night." width="100%" />
 
   <sub>Statistics, AI engineering and computational politics.</sub>
 
