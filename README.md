@@ -60,24 +60,27 @@ I'm particularly interested in applying statistical learning, NLP and AI to poli
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <a href="https://github.com/BadrELJAOUHARI/GlmmTMB-mice"><img src="./assets/imputation-pixel.gif" alt="Animated pixel-art missing-data matrix with cells filling in and a simulation trace" width="100%" /></a>
-      <sub>03 / statistical methodology</sub>
+      <a href="https://github.com/BadrELJAOUHARI/political-revolution-simulation"><img src="https://raw.githubusercontent.com/BadrELJAOUHARI/political-revolution-simulation/main/media/matched-playback.gif" alt="Animated playback of three matched agent-based simulations over 365 days" width="100%" /></a>
+      <sub>03 / agent-based modelling</sub>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/BadrELJAOUHARI/GlmmTMB-mice">Multilevel imputation with glmmTMB + mice</a></strong>
-      <p>A custom R imputation function and simulation study comparing multilevel multiple imputation approaches across different missing-data settings, including performance and runtime comparisons.</p>
-      <sub><code>R</code> <code>mice</code> <code>glmmTMB</code> <code>Monte Carlo</code></sub>
-      <p><a href="https://github.com/BadrELJAOUHARI/GlmmTMB-mice">Explore project ↗</a></p>
+      <strong><a href="https://github.com/BadrELJAOUHARI/political-revolution-simulation">Political Revolution Simulation</a></strong>
+      <p>Can a government crush protests and still collapse? A theoretical agent-based study of collective behaviour and institutional breakdown across <strong>900 matched simulation runs, 300 starting configurations and 1,000 citizens per configuration</strong>.</p>
+      <p>Network dynamics, Monte Carlo experiments, sensitivity analysis, and a comparison of logistic regression and XGBoost using grouped validation and probability calibration. Includes an interactive Streamlit dashboard.</p>
+      <p><em>Synthetic experiment, not an empirically validated forecast of political events.</em></p>
+      <sub><code>Python</code> <code>NumPy</code> <code>NetworkX</code> <code>scikit-learn</code> <code>XGBoost</code> <code>Streamlit</code></sub>
+      <p><a href="https://github.com/BadrELJAOUHARI/political-revolution-simulation">Explore project ↗</a></p>
     </td>
   </tr>
 </table>
 
-<sub>Pixel-art illustrations of each project's concept, not screenshots or empirical results.</sub>
+<sub>UN Voting Explorer and ORBIT use illustrative pixel art; Political Revolution Simulation shows actual saved synthetic simulation playback.</sub>
 
 #### More research and experiments
 
 | Project | What it explores |
 | :-- | :-- |
+| [Multilevel imputation with glmmTMB + mice](https://github.com/BadrELJAOUHARI/GlmmTMB-mice) | Custom R imputation function, Monte Carlo comparison of multilevel multiple imputation methods, performance and runtime benchmarking. |
 | [Missing Income in Europe](https://github.com/BadrELJAOUHARI/ESS9-Household-Income-Multiple-Imputation) | Collaborative five-country ESS study of income nonresponse, survey weights and multiple imputation in R and Quarto. |
 | [FIFA Rankings & National Team Performance](https://github.com/BadrELJAOUHARI/bayesian-fifa-ranking) | Bayesian regression with a Gibbs sampler implemented from scratch in R, MCMC diagnostics and prior sensitivity analysis. |
 | [Child stunting in Marrakech-Tensift-El Haouz](https://github.com/BadrELJAOUHARI/Regional-Analysis-of-Child-Stunting-in-Marrakech-Tensift-El-Haouz-DHS-2003-2004) | DHS survey data, socioeconomic indicators and logistic regression in Stata. |
@@ -90,8 +93,8 @@ I'm particularly interested in applying statistical learning, NLP and AI to poli
 | Area | Tools and methods |
 | :-- | :-- |
 | **Programming** | Python, R, SQL |
-| **Statistics** | Bayesian inference, multilevel models, multiple imputation, Monte Carlo simulation, survey data analysis |
-| **Machine learning & NLP** | pandas, NumPy, SciPy, scikit-learn, NLTK, clustering, text classification, retrieval and RAG prototypes |
+| **Statistics** | Bayesian inference, multilevel models, multiple imputation, Monte Carlo simulation, agent-based modelling, survey data analysis |
+| **Machine learning & NLP** | pandas, NumPy, SciPy, scikit-learn, XGBoost, NLTK, clustering, probability calibration, text classification, retrieval and RAG prototypes |
 | **Research software & engineering** | FastAPI, REST APIs, Streamlit, Plotly, NetworkX, Docker Compose, pytest, Git, GitHub Actions |
 | **Statistical computing & reproducibility** | Quarto, mice, glmmTMB, ggplot2, tidyverse, Stata, Mplus, JAGS |
 | **Other tools I've explored** | C++, JavaScript, CSS, Three.js, Blender, Adobe Creative Cloud |
