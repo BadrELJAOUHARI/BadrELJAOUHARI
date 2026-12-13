@@ -2,29 +2,88 @@
 <div align="center">
   <img src="./assets/night-window.gif" alt="Lo-fi pixel art. A late-night desk, a glowing city window and the name Badr El Jaouhari." width="100%" />
 
-  <sub>Usually somewhere between statistics, politics, and another side project.</sub>
+  <sub>Statistics, AI engineering and computational politics.</sub>
 
   <p>
     <a href="https://www.linkedin.com/in/badr-el-jaouhari-94b517246/">LinkedIn</a> &nbsp;·&nbsp;
     <a href="https://substack.com/@badreljaouhari">Substack</a> &nbsp;·&nbsp;
     <a href="https://github.com/BadrELJAOUHARI?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-    <a href="https://www.instagram.com/thepolynode/">Computational Politics Project</a>
+    <a href="https://www.instagram.com/thepolynode/">Polynode</a>
   </p>
 </div>
 
 ### 01 / hello
 
-Hey, I'm Badr. I studied international relations in my bachelor with a minor in data analytics and slowly got pulled into statistics. I liked working with political data during my bachelor's, and I wanted to understand the methods properly. I haven't really left politics behind. I just spend a lot more time in R Studio now. I'm originally from Morocco and currently based in Voorburg, near The Hague. I'm finishing a **MSc in Methodology, Statistics and Data Science at Utrecht University**, following the **European Master in Official Statistics (EMOS)** track.
+Hey, I'm Badr. I studied international relations with a minor in data analytics and gradually got pulled into statistics. I wanted to understand the methods behind the political data I was working with. I haven't really left politics behind; I just spend a lot more time writing code now.
+
+I'm currently finishing an **MSc in Methodology, Statistics and Data Science at Utrecht University**, following the European Master in Official Statistics (EMOS) track, with the Utrecht Excellence Scholarship. I'm based near The Hague.
+
+I'm particularly interested in applying statistical learning, NLP and AI to political behaviour, international relations and public policy, and in building tools that make these methods useful outside a research notebook.
 
 ### 02 / on my desk lately
 
-- **Master's thesis at Statistics Netherlands (CBS):** looking at machine-learning approaches to automatic editing of business survey data. I'm part of the Methodology Department in The Hague.
-- **Research at Utrecht University:** recently worked on multilevel missing-data methods, including a custom `mice` imputation function using `glmmTMB` and a simulation study of how it performs.
-- **After hours:** working on small data projects (like [theploynode](https://www.instagram.com/thepolynode/)) and writing about technology, politics, and whatever has been on my mind lately on [Substack](https://substack.com/@badreljaouhari).
+- **Statistics Netherlands (CBS):** Master's thesis in the Methodology Department, exploring machine-learning approaches to automatic editing of business survey data.
+- **Utrecht University:** Student assistant working on AI-based multilingual speech transcription and model evaluation in the LENA research project.
+- **Missing Data Group:** Developed a custom multilevel imputation function using `glmmTMB` and `mice`, and investigated its performance through simulation.
+- **After hours:** Building geopolitical research applications, experimenting with AI engineering and sharing computational politics analyses through [Polynode](https://www.instagram.com/thepolynode/).
 
 <div align="center"><img src="./assets/stargap.png" alt="Pixel stars divider" width="100%" /></div>
 
-### 03 / places I've learned things
+### 03 / featured projects
+
+#### [UN Voting Explorer v2.0](https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2)
+
+An interactive research application for exploring UN General Assembly voting behaviour from 1946 to 2026. Built on a reproducibly prepared official UN dataset of **954,189 country-vote observations, 5,729 voting records and 202 historical country codes**.
+
+- Bilateral and multi-country voting comparisons, historical alignment shifts, interactive maps and similarity rankings.
+- Hierarchical clustering, voting networks, overlap diagnostics and sensitivity analysis.
+- Transparent rule-based issue classification and a documentary search assistant using keyword retrieval and TF-IDF/latent semantic indexing, with optional citation-based LLM generation over a small resolution corpus.
+
+**Stack:** Python, pandas, NumPy, SciPy, scikit-learn, NetworkX, FastAPI, Streamlit, Plotly, Docker Compose, pytest, GitHub Actions.
+
+[Explore the v2.0 source and documentation](https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2) · [Data and methodology](https://github.com/BadrELJAOUHARI/un-voting/blob/un-voting-explorer-v2/README.md)
+
+#### [ORBIT | Strategic Narrative Observatory](https://github.com/BadrELJAOUHARI/orbit-observatory/tree/main/orbit-observatory)
+
+An experimental 3D research interface for exploring diplomatic narratives and positions on international conflicts. The current prototype visualizes a small curated corpus of statements concerning Ukrainian sovereignty and territorial integrity, with a timeline, evidence dossiers and links to original sources.
+
+**Stack:** Python, JavaScript, Three.js, text annotation and interactive visualization.
+
+*Research prototype; corpus expansion and validated NLP-based measurement remain ongoing work.*
+
+#### [Multilevel imputation with glmmTMB + mice](https://github.com/BadrELJAOUHARI/GlmmTMB-mice)
+
+A custom R imputation function and simulation study comparing multilevel multiple imputation approaches under different missing-data settings. Includes model-performance and runtime comparisons.
+
+**Stack:** R, mice, glmmTMB, multilevel modelling, Monte Carlo simulation.
+
+#### More research and experiments
+
+| Project | What it explores |
+| :-- | :-- |
+| [Missing Income in Europe](https://github.com/BadrELJAOUHARI/ESS9-Household-Income-Multiple-Imputation) | Collaborative five-country ESS study of income nonresponse, survey weights and multiple imputation in R and Quarto. |
+| [FIFA Rankings & National Team Performance](https://github.com/BadrELJAOUHARI/bayesian-fifa-ranking) | Bayesian regression with a Gibbs sampler implemented from scratch in R, MCMC diagnostics and prior sensitivity analysis. |
+| [Child stunting in Marrakech-Tensift-El Haouz](https://github.com/BadrELJAOUHARI/Regional-Analysis-of-Child-Stunting-in-Marrakech-Tensift-El-Haouz-DHS-2003-2004) | DHS survey data, socioeconomic indicators and logistic regression in Stata. |
+| [Five Minutes to Midnight](https://github.com/BadrELJAOUHARI/5-Minutes-to-Midnight) | A tabletop Cold War strategy-game prototype about influence, brinkmanship and nuclear risk. |
+| [HousingyBot](https://github.com/BadrELJAOUHARI/housingybot) | A Python template for monitoring permitted public listings and sending notifications. |
+| [Predicting cat weight](https://github.com/BadrELJAOUHARI/Predicting-Cat-Weight-and-Health-Indicators-from-Veterinary-Records-in-R) | Random forests versus linear regression on veterinary records. Yes, it's actually about cats. |
+
+### 04 / the toolbox
+
+| Area | Tools and methods |
+| :-- | :-- |
+| **Programming** | Python, R, SQL |
+| **Statistics** | Bayesian inference, multilevel models, multiple imputation, Monte Carlo simulation, survey data analysis |
+| **Machine learning & NLP** | pandas, NumPy, SciPy, scikit-learn, NLTK, clustering, text classification, retrieval and RAG prototypes |
+| **Research software & engineering** | FastAPI, REST APIs, Streamlit, Plotly, NetworkX, Docker Compose, pytest, Git, GitHub Actions |
+| **Statistical computing & reproducibility** | Quarto, mice, glmmTMB, ggplot2, tidyverse, Stata, Mplus, JAGS |
+| **Other tools I've explored** | C++, JavaScript, CSS, Three.js, Blender, Adobe Creative Cloud |
+
+I like learning tools when a project actually gives me a reason to use them. The list changes pretty often.
+
+<div align="center"><img src="./assets/stargap.png" alt="Pixel stars divider" width="100%" /></div>
+
+### 05 / places I've learned things
 
 | When | Where | What I did |
 | :-- | :-- | :-- |
@@ -34,50 +93,11 @@ Hey, I'm Badr. I studied international relations in my bachelor with a minor in 
 
 A few workplaces have also shaped how I think about data:
 
-- **Statistics Netherlands (CBS), 2026 to present.** Graduation intern in the Methodology Department, working on the use of machine learning in survey editing.
-- **Utrecht University, February to October 2026.** Research trainee with the Missing Data Group. Wrote R code and ran simulations comparing multilevel imputation methods.
-- **Joint Impact Model Foundation / FMO, March to September 2026.** Worked on impact analysis for partner banks in emerging markets and model testing.
-- **UCESA, 2024.** Worked on international partnerships, including the onboarding of five member states, and research into climate mobility in Africa.
-- **SNRT, 2023.** Helped review international partnership agreements and co-write the annual activity report.
-
-### 04 / projects
-
-A few things I've worked on. Some are full analyses; others started as experiments or course projects.
-
-- [**Multilevel imputation with `glmmTMB` + `mice`**](https://github.com/BadrELJAOUHARI/GlmmTMB-mice)  
-  An R imputation function and a simulation study comparing it with an existing multilevel approach.
-
-- [**Bayesian FIFA ranking analysis**](https://github.com/BadrELJAOUHARI/bayesian-fifa-ranking-analysis)  
-  Bayesian regression on FIFA rankings and wins, with a Gibbs sampler written in R.
-
-- [**Five Minutes to Midnight**](https://github.com/BadrELJAOUHARI/5-Minutes-to-Midnight)  
-  A Cold War strategy board-game design about influence, brinkmanship, and nuclear risk. A tabletop prototype, not a video game.
-
-- [**HousingyBot**](https://github.com/BadrELJAOUHARI/housingybot)  
-  A Python template for monitoring permitted public listings and sending notifications.
-
-- [**Child stunting in Marrakech-Tensift-El Haouz**](https://github.com/BadrELJAOUHARI/Regional-Analysis-of-Child-Stunting-in-Marrakech-Tensift-El-Haouz-DHS-2003-2004)  
-  DHS data, Stata, logistic regression, and socioeconomic indicators.
-
-- [**Predicting cat weight**](https://github.com/BadrELJAOUHARI/Predicting-Cat-Weight-and-Health-Indicators-from-Veterinary-Records-in-R)  
-  Random forests versus linear regression on veterinary records. Yes, it's actually about cats.
-
-A few other experiments live in [my repositories](https://github.com/BadrELJAOUHARI?tab=repositories).
-
-<div align="center"><img src="./assets/stargap.png" alt="Pixel stars divider" width="100%" /></div>
-
-### 05 / the toolbox
-
-| | |
-| :-- | :-- |
-| **Most-used languages** | R, Python, SQL |
-| **Statistical software** | Stata, **Mplus**, **JAGS** |
-| **R and reproducibility** | Quarto, `mice`, `glmmTMB`, `ggplot2`, `tidyverse` |
-| **Python and ML** | pandas, NumPy, NLTK, scikit-learn, random forests |
-| **Methods I work with** | Bayesian inference, multilevel models, multiple imputation, Monte Carlo simulations, survey data analysis |
-| **Other things I've tried** | C++, JavaScript, CSS, Blender, Adobe Creative Cloud |
-
-I like learning tools when a project actually gives me a reason to use them. The list changes pretty often.
+- **Statistics Netherlands (CBS), 2026 to present.** Graduation intern in the Methodology Department, working on machine learning for survey editing.
+- **Utrecht University, 2026 to present.** Student assistant in AI-based speech transcription research; previously worked on multilevel missing-data methods as a research trainee.
+- **Joint Impact Model Foundation / FMO, March to September 2026.** Impact analysis for partner banks in emerging markets and model testing.
+- **UCESA, 2024.** International partnerships, including onboarding five member states, and research into climate mobility in Africa.
+- **SNRT, 2023.** Reviewed international partnership agreements and co-wrote the annual activity report.
 
 ### 06 / some highlights along the way
 
@@ -88,9 +108,11 @@ I like learning tools when a project actually gives me a reason to use them. The
 - Selected for the **US Embassy in Morocco's Leadership Lab**, among 60 fellows from over 1,200 applicants.
 - Founded **Artscape UM6P**, a student club for arts and culture. Also helped organize the **Local Conference of Youth Morocco 2025** and worked on the youth statement for COP30.
 
-### 07 / when I'm not in RStudio
+### 07 / what I'm looking toward
 
-Usually reading something about politics or philosophy, trying to write, learning a language, playing tennis, swimming, or messing with a design idea in Blender. Arabic is my first language; I also speak English and French, and I'm learning Dutch and German.
+I'm interested in research and early-career opportunities starting in 2027, particularly in the Netherlands, at the intersection of **data science, AI engineering, computational social science and geopolitical research**. I'm also interested in PhD research on the reliable measurement of political behaviour using statistical and machine-learning methods.
+
+When I'm not coding, I'm usually reading something about politics or philosophy, learning a language, playing tennis, swimming or working on another design idea. I speak Arabic, English and French, and I'm learning Dutch and German.
 
 I write on [Substack](https://substack.com/@badreljaouhari) when I have an idea I want to explore beyond a figure or a regression table.
 
