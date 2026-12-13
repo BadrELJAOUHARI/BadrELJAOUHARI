@@ -38,11 +38,13 @@ I'm particularly interested in applying statistical learning, NLP and AI to poli
       <sub>01 / geopolitical analytics</sub>
     </td>
     <td valign="middle">
+      <br />
       <strong><a href="https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2">UN Voting Explorer v2.0</a></strong>
       <p>Explore UN General Assembly voting behaviour from 1946 to 2026: <strong>954,189 observations, 5,729 voting records and 202 historical country codes</strong>.</p>
       <p>Interactive alignment maps, historical shifts, clustering, voting networks, sensitivity analysis, issue classification and a small-corpus RAG prototype.</p>
       <sub><code>Python</code> <code>FastAPI</code> <code>Streamlit</code> <code>Docker</code> <code>scikit-learn</code> <code>NetworkX</code> <code>pytest</code></sub>
       <p><a href="https://github.com/BadrELJAOUHARI/un-voting/tree/un-voting-explorer-v2">Explore project ↗</a></p>
+      <br />
     </td>
   </tr>
   <tr>
@@ -51,30 +53,34 @@ I'm particularly interested in applying statistical learning, NLP and AI to poli
       <sub>02 / computational politics</sub>
     </td>
     <td valign="middle">
+      <br />
       <strong><a href="https://github.com/BadrELJAOUHARI/orbit-observatory/tree/main/orbit-observatory">ORBIT | Strategic Narrative Observatory</a></strong>
       <p>A 3D research prototype for exploring diplomatic positions on international conflicts. Curated evidence on Ukrainian sovereignty, interactive timelines and original-source dossiers.</p>
       <p><em>Experimental prototype; corpus expansion and validated NLP measurement are ongoing.</em></p>
       <sub><code>Python</code> <code>JavaScript</code> <code>Three.js</code> <code>Text annotation</code></sub>
       <p><a href="https://github.com/BadrELJAOUHARI/orbit-observatory/tree/main/orbit-observatory">Explore project ↗</a></p>
+      <br />
     </td>
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <a href="https://github.com/BadrELJAOUHARI/political-revolution-simulation"><img src="https://raw.githubusercontent.com/BadrELJAOUHARI/political-revolution-simulation/main/media/matched-playback.gif" alt="Animated playback of three matched agent-based simulations over 365 days" width="100%" /></a>
+      <a href="https://github.com/BadrELJAOUHARI/political-revolution-simulation"><img src="./assets/revolution-pixel.svg" alt="Illustrative pixel-art terminal showing three agent networks and simulation trends" width="100%" /></a>
       <sub>03 / agent-based modelling</sub>
     </td>
     <td valign="middle">
+      <br />
       <strong><a href="https://github.com/BadrELJAOUHARI/political-revolution-simulation">Political Revolution Simulation</a></strong>
       <p>Can a government crush protests and still collapse? A theoretical agent-based study of collective behaviour and institutional breakdown across <strong>900 matched simulation runs, 300 starting configurations and 1,000 citizens per configuration</strong>.</p>
       <p>Network dynamics, Monte Carlo experiments, sensitivity analysis, and a comparison of logistic regression and XGBoost using grouped validation and probability calibration. Includes an interactive Streamlit dashboard.</p>
       <p><em>Synthetic experiment, not an empirically validated forecast of political events.</em></p>
       <sub><code>Python</code> <code>NumPy</code> <code>NetworkX</code> <code>scikit-learn</code> <code>XGBoost</code> <code>Streamlit</code></sub>
       <p><a href="https://github.com/BadrELJAOUHARI/political-revolution-simulation">Explore project ↗</a></p>
+      <br />
     </td>
   </tr>
 </table>
 
-<sub>UN Voting Explorer and ORBIT use illustrative pixel art; Political Revolution Simulation shows actual saved synthetic simulation playback.</sub>
+<sub>All three featured projects use illustrative pixel art. Actual simulation playback is available in the Political Revolution Simulation repository.</sub>
 
 #### More research and experiments
 
